@@ -1,5 +1,5 @@
 ### About
-I currently work on geospatial technology at <a target="_blank" href="https://www.bp.com/en-US">bp America</a>, focusing on data science and engineering, enterprise geospatial systems, cloud-based application development, GeoAI and computer vision.
+I currently work as a Geospatial Technology Engineer at <a target="_blank" href="https://www.bp.com/en-US">bp America</a>, focusing on data science and engineering, enterprise geospatial systems, cloud-based application development, GeoAI and computer vision. 
 
 I recently completed my Ph.D. in Geography and Environmental Studies at the University of Texas at Austin, where I was advised by Dr. <a target="_blank" href="https://liberalarts.utexas.edu/geography/faculty/jam5889">Jennifer A. Miller</a>. My research focuses on spatial data science and geographic information science, with applications in ecology, environmental systems, human–environment interactions, and geographic attribution.
 
@@ -7,7 +7,7 @@ I recently completed my Ph.D. in Geography and Environmental Studies at the Univ
 ### Education
 
 - (2021-2026) Ph.D. in Geography and Environmental Studies, Department of Geography and the Environment, University of Texas at Austin
-- (2018-2020) M.Sc. in Geospatial Data Science, School for Environment and Sustainability, University of Michigan at Ann Arbor
+- (2018-2020) M.Sc. in Geospatial Data Science, Graduate Certificate in Data Science, School for Environment and Sustainability, University of Michigan at Ann Arbor
 - (2014-2018) B.Sc. in Environmental Science, Beijing Normal University - Hong Kong Baptist University United International College
 
 ### Research
@@ -16,11 +16,25 @@ I recently completed my Ph.D. in Geography and Environmental Studies at the Univ
   - Developed GeoAI frameworks for geographic attribution from pollen and biological assemblages by combining spatial data science, species distribution modeling, and deep learning across biotic, abiotic, movement, and social (BAMS) data.
   - Built language-enhanced spatial learning methods that integrate pretrained location representations, large-language-model-derived species embeddings, gated attention, contrastive learning, and globally simulated assemblages to learn geographic signatures and support zero-shot prediction for previously unseen taxa.
 
+- **Renewable Energy Geospatial Modeling and Analysis** - National Renewable Energy Laboratory (NREL)
+  - Developed scalable geospatial modeling pipelines using the Renewable Energy Potential (reV) model and high-performance computing systems to evaluate wind and solar energy deployment scenarios.
+  - Developed reproducible Python workflows for geospatial database integration and large-scale spatial analysis to support long-term renewable energy capacity planning.
+  - 
+- **Healthcare Accessibility and Trauma System Modeling** - Dell Medical School, University of Texas at Austin & School of Medicine, University of Louisville
+  - Developed GIS-based spatial accessibility models and applications integrating federal datasets to evaluate trauma center access and healthcare readiness.
+  - Collaborated with clinicians and policy specialists to support evidence-based healthcare policy and planning.
+
 
 ### Peer-Reviewed Publications/Proceedings
-#### 2025
+#### 2027
 
-Shao Y., V. Hugo R. Prudente, J. Blesh, <ins>H. Wang</ins>, P. Rao, M. Jain (2026). Mapping Cover Crops and Winter Land Cover in Michigan Using Sentinel-1 and Sentinel-2 Imagery and Google Earth Engine. <i>Remote Sensing.</i> <a target="_blank" href="https://www.mdpi.com/2072-4292/18/12/1933">[Link]</a>
+<ins>Wang H.</ins>, G. Mai, K. C. Arrowsmith, S. Jha, J. A. Miller (2027). GELR: Geographic Attribution of Multi-Species Pollen Assemblages with Gated Attention and Language-Enhanced Location Representations. <i>International Journal of Geographical Information Science.</i> (In Press)
+
+#### 2026
+
+Shao Y., V. Hugo R. Prudente, J. Blesh, <ins>H. Wang</ins>, P. Rao, M. Jain (2026). Mapping Cover Crops and Winter Land Cover in Michigan Using Sentinel-1 and Sentinel-2 Imagery and Google Earth Engine. <i>Remote Sensing, 18</i>(12), 1933. <a target="_blank" href="https://www.mdpi.com/2072-4292/18/12/1933">[Link]</a>
+
+#### 2025
 
 Herrick, E., M. Jain, K. Connell, <ins>H. Wang</ins>, W. Zhou, M. Deshpande, J. Blesh (2025). Increasing crop rotation diversity with cover crops builds climate resilience on working farms. <i>Environmental Research Letters.</i> 20(12),124025. <a target="_blank" href="https://iopscience.iop.org/article/10.1088/1748-9326/ae1c53/meta">[Link]</a> 
 
